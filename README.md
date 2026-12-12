@@ -1,3 +1,6 @@
+> **This repository is archived.** Development continues in [kolay-apps/apps/portal](https://github.com/makolay322/kolay-apps/tree/main/apps/portal).
+> Install and update Kolay Portal through [Kolay Hub](https://github.com/makolay322/kolay-apps/releases/tag/hub-latest). The instructions below describe the archived version.
+
 <p align="center"><img src="docs/assets/banner.svg" alt="Kolay Portal" width="100%"></p>
 
 <p align="center">
